@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.encrypted {
+  color: rgba(255,255,255,0.65); /* lighter / dimmed while scrambled */
+  font-family: 'Menlo', 'Courier New', monospace;
+  transition: color 180ms ease;
+  letter-spacing: 0.02em;
+}
+
+.revealed {
+  color: white; /* final revealed text color */
+  font-weight: 600;
+  transition: color 180ms ease;
+}
